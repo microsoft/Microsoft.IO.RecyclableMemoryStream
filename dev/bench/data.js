@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796316956142,
+  "lastUpdate": 1796316999487,
   "repoUrl": "https://github.com/microsoft/Microsoft.IO.RecyclableMemoryStream",
   "entries": {
     "Benchmark.Net Benchmark": [
@@ -4784,6 +4784,42 @@ window.BENCHMARK_DATA = {
             "value": 118492479.78301887,
             "unit": "ns",
             "range": "± 4887055.913326556"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "9985727e6ca12bb583bb0db6fa8ed98e044957bb",
+          "message": "Bump github/codeql-action/analyze from 4.39.0 to 4.39.5 (#494)\n\nBumps [github/codeql-action/analyze](https://github.com/github/codeql-action) from 4.39.0 to 4.39.5.\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee...915412ff23e8b7659517e607487dbeae018f2934)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.5\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-03T08:55:18-08:00",
+          "tree_id": "cacae7cc0575b47cad6e8777893b06bbb32f92f8",
+          "url": "https://github.com/microsoft/Microsoft.IO.RecyclableMemoryStream/commit/9985727e6ca12bb583bb0db6fa8ed98e044957bb"
+        },
+        "date": 1796316998741,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BenchmarkTests.WriteTest.WriteByte",
+            "value": 55553155.7,
+            "unit": "ns",
+            "range": "± 13492777.647618879"
+          },
+          {
+            "name": "BenchmarkTests.WriteTest.WriteSpan",
+            "value": 108188706.31333333,
+            "unit": "ns",
+            "range": "± 5456385.152542917"
           }
         ]
       }
