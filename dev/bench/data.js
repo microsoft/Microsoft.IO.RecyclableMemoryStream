@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1793220293480,
+  "lastUpdate": 1796316916793,
   "repoUrl": "https://github.com/microsoft/Microsoft.IO.RecyclableMemoryStream",
   "entries": {
     "Benchmark.Net Benchmark": [
@@ -4712,6 +4712,42 @@ window.BENCHMARK_DATA = {
             "value": 104756074.6625,
             "unit": "ns",
             "range": "± 5467206.261762221"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "06903c0e7b965f4ff35748baba7aa0ccf791d10b",
+          "message": "Bump actions/setup-dotnet from 6.0.0 to 6.1.0 (#492)\n\nBumps [actions/setup-dotnet](https://github.com/actions/setup-dotnet) from 6.0.0 to 6.1.0.\n- [Release notes](https://github.com/actions/setup-dotnet/releases)\n- [Commits](https://github.com/actions/setup-dotnet/compare/a98b56852c35b8e3190ac28c8c2271da59106c68...0f4a354dd5547a28c70b7853dbd95d5b67886e73)\n\n---\nupdated-dependencies:\n- dependency-name: actions/setup-dotnet\n  dependency-version: 6.1.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-03T08:54:23-08:00",
+          "tree_id": "31a9f23ebc99d8390fe06f09edd57ca4d02f75d5",
+          "url": "https://github.com/microsoft/Microsoft.IO.RecyclableMemoryStream/commit/06903c0e7b965f4ff35748baba7aa0ccf791d10b"
+        },
+        "date": 1796316915876,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BenchmarkTests.WriteTest.WriteByte",
+            "value": 24528615.466666665,
+            "unit": "ns",
+            "range": "± 202886.91199457704"
+          },
+          {
+            "name": "BenchmarkTests.WriteTest.WriteSpan",
+            "value": 69901976.15151516,
+            "unit": "ns",
+            "range": "± 5374956.874032846"
           }
         ]
       }
