@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796316916793,
+  "lastUpdate": 1796316956142,
   "repoUrl": "https://github.com/microsoft/Microsoft.IO.RecyclableMemoryStream",
   "entries": {
     "Benchmark.Net Benchmark": [
@@ -4748,6 +4748,42 @@ window.BENCHMARK_DATA = {
             "value": 69901976.15151516,
             "unit": "ns",
             "range": "± 5374956.874032846"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b3eca101d06301c6ad4223cb99cae65e440653d4",
+          "message": "Bump dotnet-sdk from 8.0.427 to 8.0.428 (#493)\n\nBumps [dotnet-sdk](https://github.com/dotnet/sdk) from 8.0.427 to 8.0.428.\n- [Release notes](https://github.com/dotnet/sdk/releases)\n- [Commits](https://github.com/dotnet/sdk/compare/v8.0.427...v8.0.428)\n\n---\nupdated-dependencies:\n- dependency-name: dotnet-sdk\n  dependency-version: 8.0.428\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-03T08:54:48-08:00",
+          "tree_id": "bb807538bd97d9c8de6f41b0af4f40a0ddbcdacf",
+          "url": "https://github.com/microsoft/Microsoft.IO.RecyclableMemoryStream/commit/b3eca101d06301c6ad4223cb99cae65e440653d4"
+        },
+        "date": 1796316955295,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "BenchmarkTests.WriteTest.WriteByte",
+            "value": 33221315,
+            "unit": "ns",
+            "range": "± 197461.10689839267"
+          },
+          {
+            "name": "BenchmarkTests.WriteTest.WriteSpan",
+            "value": 118492479.78301887,
+            "unit": "ns",
+            "range": "± 4887055.913326556"
           }
         ]
       }
